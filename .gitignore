@@ -60,8 +60,12 @@ service-account-csr.json
 *.key
 *.crt
 *.csr
+# Numéro de série de la CA (chapitre 04)
+/ca.srl
 # Kubeconfigs (chapitre 05)
 *.kubeconfig
+# Config de chiffrement générée, contient la clé (chapitre 06)
+/encryption-config.yaml
 # Configs générées à partir de configs/ (chapitre 09)
 /10-bridge.conf
 /kubelet-config.yaml
